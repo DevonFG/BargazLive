@@ -19,6 +19,15 @@ specific platform to have new content. In cases like that, the untested feature 
 Additional Note: Error versions can have beta, dev, and release version
 before and afterwards due to the multi-use of the version type.
 
+## v26.2.0-dev.4 - Dec 18
+- Added development branch
+- Changed .gitignore
+  - Excludes everything by default with exceptions listed (fix after this commit, kept all turned on so github would see files being deleted)
+  - Additional exclusions listed just in case
+- Website files moved to Bargaz Core System repository
+- Removed the .vscode folder given it's no longer needed
+- Made a new, basic package.json
+
 ## v26.2.0-dev.3 - Nov 21
 - Removed stale "main" in package.json
 

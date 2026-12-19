@@ -1,13 +1,57 @@
+# Ignore everything by default
+#*
+
+# Project configuration and documentation
+!/.gitignore
+!/.env.example
+!/README.md
+!/CHANGELOG.md
+!/package.json
+!/package-lock.json
+!/ecosystem.config.cjs
+
+# Website configuration
+!/bargaz
+!/bargaz.cmd
+!/github-files.js
+!/host.mjs
+!/markdown-links.js
+!/next.config.mjs
+!/proxy.js
+
+# Website source
+!/app/
+!/components/
+!/public/
+!/screens/
+
+# Project VS Code settings
+!/.vscode/
+/.vscode/*
+!/.vscode/settings.json
+
+# Generated preview
+/app/preview/
+
+# Credentials and secrets
 .env
 .env.*
-!.env.example
-node_modules/
-.next/
-out/
-build/
-*.tsbuildinfo
-data/
+!/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.p8
+credentials.json
+token
+token.*
+secrets/
+.secrets/
+.ssh/
+
+# Databases and runtime data
 databases/
+data/
 *.db
 *.db-*
 *.db.*
@@ -17,21 +61,52 @@ databases/
 *.sqlite3
 *.sqlite3-*
 *.sqlite3.*
+bot-config.json
+data.json
+
+# Logs and process management
 logs/
 *.log
-.pm2/
 *.pid
 *.pid-lock
-*.pem
-*.key
-*.p12
-*.pfx
-*.p8
-.DS_Store
-Thumbs.db
+.pm2/
+
+# Dependencies and generated files
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.next/
+out/
+build/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# Personal configuration
+.gitconfig
+.bashrc
+.bash_history
+.bash_profile
+.profile
+
+# Nested repositories
+Bargaz/
+BargazCoreSystem/
+BargazBot/
+BargazLive/
+
+# Temporary files and archives
+*.tmp
 *.swp
 *.swo
 *~
-.bargaz-host.json
-app/preview/
-.bargaz-host.log
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.img
+.DS_Store
+Thumbs.db
